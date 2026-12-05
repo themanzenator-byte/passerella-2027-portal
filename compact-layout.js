@@ -56,6 +56,15 @@ home=async function(){
   }
 };
 
+// Independent, static study apps; no additional account or tracking.
+const interactiveApps = {
+  geografia: [{name:'Japan Explorer',url:'interactive/GEO_INT_Japan_Explorer.html',desc:'23 capitoli · 9 ambienti · esercizi e sfide Passerella'}]
+};
+function interactiveSection(key,s){
+  const items=interactiveApps[key]||[];
+  return `<section class="category" style="margin:0 0 16px"><h2>Studio interattivo</h2>${items.length?'<div class="files">'+items.map(item=>`<div class="file-row"><div><div class="file-name">${esc(item.name)}</div><div class="file-desc">${esc(item.desc)}</div></div><a class="btn primary" style="background:${s.color};border-color:${s.color}" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Apri applicazione</a></div>`).join('')+'</div>':'<div class="empty">Nessuna applicazione interattiva ancora disponibile.</div>'}</section>`;
+}
+
 subjectPage=async function(key){
   const s=subjects[key];
   if(!s) return home();
@@ -65,6 +74,7 @@ subjectPage=async function(key){
       <div class="subject-head-main"><div class="subject-page-icon">${s.icon}</div><div><span class="badge subject-badge">${s.code}</span><h1>${s.name}</h1><p>Materiali di studio disponibili su Google Drive</p></div></div>
       <a class="btn primary compact-drive-btn" href="${s.folder}" target="_blank" rel="noreferrer">Apri cartella Drive</a>
     </div>
+    ${interactiveSection(key,s)}
     <div id="subject-load"><div class="empty">Caricamento materiali…</div></div>`;
 
   try{ await loadMaterials(); }
