@@ -58,7 +58,8 @@ home=async function(){
 
 // Independent, static study apps; no additional account or tracking.
 const interactiveApps = {
-  geografia: [{name:'Japan Explorer',url:'interactive/GEO_INT_Japan_Explorer.html',desc:'23 capitoli · 9 ambienti · esercizi e sfide Passerella'}]
+  geografia: [{name:'Japan Explorer',url:'interactive/GEO_INT_Japan_Explorer.html',desc:'23 capitoli · 9 ambienti · esercizi e sfide Passerella'},
+    {name:'Geology Explorer',url:'interactive/GEO_INT_Geology_Explorer.html',desc:'8 dossier · 20 laboratori visuali · geologia, tettonica e Alpi'}]
 };
 function interactiveSection(key,s){
   const items=interactiveApps[key]||[];
