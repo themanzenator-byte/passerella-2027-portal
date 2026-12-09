@@ -58,6 +58,7 @@ home=async function(){
 
 // Independent, static study apps; no additional account or tracking.
 const interactiveApps = {
+  chimica: [{name:'Chemistry Explorer V1.2',url:'interactive/CHI_INT_Chemistry_Explorer.html',desc:'12 capitoli · 31 laboratori interattivi · ottimizzato per iPad'}],
   fisica: [{name:'Physics Explorer V2.3',url:'interactive/FIS_INT_Physics_Explorer.html',desc:'11 capitoli · 28 laboratori interattivi · ottimizzato per iPad'}],
   geografia: [{name:'Japan Explorer',url:'interactive/GEO_INT_Japan_Explorer.html',desc:'23 capitoli · 9 ambienti · esercizi e sfide Passerella'},
     {name:'Geology Explorer',url:'interactive/GEO_INT_Geology_Explorer.html',desc:'8 dossier · 20 laboratori visuali · geologia, tettonica e Alpi'}]
