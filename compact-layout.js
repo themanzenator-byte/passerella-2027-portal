@@ -58,6 +58,7 @@ home=async function(){
 
 // Independent, static study apps; no additional account or tracking.
 const interactiveApps = {
+  biologia: [{name:'Biology Explorer V1.1',url:'interactive/BIO_INT_Biology_Explorer.html?v=1.1',desc:'14 capitoli · 39 laboratori interattivi · microlezioni dinamiche · ottimizzato per iPad'}],
   matematica: [{name:'Mathematics Explorer V1.6',url:'interactive/MAT_INT_Mathematics_Explorer.html?v=1.6',desc:'22 capitoli · 42 laboratori interattivi · microlezioni dinamiche · ottimizzato per iPad'}],
   chimica: [{name:'Chemistry Explorer V1.5',url:'interactive/CHI_INT_Chemistry_Explorer.html?v=1.5',desc:'12 capitoli · 31 laboratori interattivi · microlezioni dinamiche · ottimizzato per iPad'}],
   fisica: [{name:'Physics Explorer V2.6',url:'interactive/FIS_INT_Physics_Explorer.html?v=2.6',desc:'11 capitoli · 28 laboratori interattivi · microlezioni dinamiche · ottimizzato per iPad'}],
